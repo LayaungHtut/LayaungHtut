@@ -249,38 +249,24 @@ Contributed to internal engagement, external relations, communication, and stake
 
 </div>
 
-### Awards & Recognition
 
-<table>
-<tr>
-<td width="55">
+## 🏆 Awards & Recognition
 
-🏆
+<div align="center">
 
-</td>
-<td>
+<img src="https://img.shields.io/badge/AIGIF_2025-TOP_5_FINALIST-16A34A?style=for-the-badge&logo=leaflet&logoColor=white"/>
 
-**Outstanding Solution Award**
+### 🌱 Top 5 Finalist — AIGIF 2025
+**Asia International Green Innovation Forum**
 
-Team Phantom6 · NASA Space Apps Challenge Yangon 2026
+**Project:** Greener Safer with Rice Husk Vinegar
 
-</td>
-</tr>
-<tr>
-<td>
+Recognized among the Top 5 finalists for an innovative green solution focused on sustainable agricultural waste utilization and the production of rice husk vinegar.
 
-🌍
+<br/>
 
-</td>
-<td>
+</div>
 
-**Certificate of Participation**
-
-UNESCO Media & Information Literacy Hackathon · VeriTrace
-
-</td>
-</tr>
-</table>
 
 ---
 
