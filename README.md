@@ -1,7 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/LayaungHtut/LaYaungHtut_Portfolio/master/static/lyh_symbol_primary.svg#gh-light-mode-only" width="44" height="44" alt="LYH" />
-<img src="https://raw.githubusercontent.com/LayaungHtut/LaYaungHtut_Portfolio/master/static/lyh_symbol_reversed.svg#gh-dark-mode-only" width="44" height="44" alt="LYH" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LayaungHtut/LayaungHtut/main/assets/lyh-symbol-breathe-light.gif" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LayaungHtut/LayaungHtut/main/assets/lyh-symbol-breathe.gif" />
+  <img src="https://raw.githubusercontent.com/LayaungHtut/LayaungHtut/main/assets/lyh-symbol-breathe.gif" width="72" height="72" alt="LYH animated monogram" />
+</picture>
 
 <h1>LA YAUNG HTUT</h1>
 
